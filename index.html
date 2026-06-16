@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Submitted!</title>
+    <style>
+        :root{--space:1.25rem;}
+        body{font-family: Arial, Helvetica, sans-serif;padding:2rem;line-height:1.4;background:#fff}
+        fieldset{margin:0 0 var(--space) 0;padding:0.75rem;border-radius:6px;border:1px solid #ddd;max-width:520px}
+        form{max-width:520px}
+        label{display:block;margin:0 0 0.75rem 0;font-weight:600}
+        input[type="text"], input[type="email"], input[type="password"], select, button{display:block;width:100%;max-width:520px;padding:0.5rem;border:1px solid #ccc;border-radius:4px;margin-bottom:0.5rem}
+        button{width:fit-content;background:#1976d2;color:#fff;border:none;padding:0.5rem 1rem;cursor:pointer}
+    </style>
+</head>
+<body>
+    <h1>PERSONAL DETAILS</h1>
+    <fieldset>
+        <legend>ACCOUNT</legend>
+        <form action="index/step2.html" method="get">
+            <h2>First Name</h2>
+            <label for="first_name"></label>
+            <input type="text" id="first_name" name="first_name" required placeholder="Type your first name"> <br />
+            <h2>Last Name</h2>
+            <label for="last_name"></label>
+            <input type="text" id="last_name" name="last_name" required placeholder="Type your last name"> <br />
+            <h2>CNIC Number</h2>
+            <label for="cnic"></label>
+            <input type="text" id="cnic" name="cnic" required placeholder="Type your CNIC number"> <br />
+            <div style="display:flex;justify-content:space-between;gap:1rem;align-items:center;flex-wrap:wrap;">
+                <button type="button" onclick="history.back()" style="background:none;border:none;padding:0;margin:0;cursor:pointer;" aria-label="Go back">
+                    <img src="assets/back.svg" alt="Back" style="max-width:160px;width:100%;height:auto;display:block;" />
+                </button>
+                <button type="submit" style="background:none;border:none;padding:0;margin:0;">
+                    <img src="assets/next.svg" alt="Next" style="max-width:160px;width:100%;height:auto;display:block;" />
+                </button>
+            </div>
+        </form>
+    </fieldset>
+</body>
+</html>
